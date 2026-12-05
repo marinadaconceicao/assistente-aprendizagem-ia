@@ -1,0 +1,12 @@
+# Segurança da chave de API
+.env
+
+# Ambiente virtual
+.venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Configurações locais do PyCharm
+.idea/
